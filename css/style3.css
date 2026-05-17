@@ -717,12 +717,14 @@ html {
 @media only screen and (max-width: 767px) {
     /* 1 seul produit par ligne sur mobile pour éviter les débordements */
     .product-item, 
+    .product-item.col-6,
+    .product-item.col-md-3,
     .similar-products [class*='col-'],
     .product-category [class*='col-'] {
         flex: 0 0 100% !important;
         max-width: 100% !important;
         width: 100% !important;
-        margin-bottom: 30px;
+        margin-bottom: 30px !important;
     }
     
     .page-header {

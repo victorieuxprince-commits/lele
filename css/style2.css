@@ -43,10 +43,13 @@ body {
     background-color: #f8f9fa;
     font-family: 'Poppins', sans-serif;
     overflow-x: hidden;
+    max-width: 100%;
 }
 
 html {
     scroll-behavior: smooth;
+    overflow-x: hidden;
+    max-width: 100%;
 }
 
 /* ========== NOUVEAU DESIGN POUR L'EN-TÊTE DE PAGE ========== */
@@ -985,6 +988,16 @@ html {
         left: 0;
     }
     
+    /* Désactiver les sous-menus noirs et chevrons sur mobile */
+    .side-menu ul li ul,
+    .side-menu ul li:hover ul {
+        display: none !important;
+    }
+    
+    .side-menu .fa-angle-right {
+        display: none !important;
+    }
+    
     .slider {
         width: 100%;
         margin-left: 0;
@@ -992,6 +1005,8 @@ html {
     
     #menu-btn {
         display: block;
+        margin-right: 10px;
+        font-size: 22px;
     }
     
     .top-nav-bar {
@@ -1002,8 +1017,28 @@ html {
     
     .Search-box {
         width: 100%;
-        order: 2;
-        margin-top: 10px;
+        order: 1; /* Keep search box on top */
+        margin-top: 0px;
+        display: flex;
+        align-items: center;
+        flex-wrap: nowrap;
+    }
+    
+    .Search-box img {
+        height: 35px;
+        margin-right: 10px;
+    }
+    
+    .form-control {
+        flex: 1;
+        margin-left: 5px;
+        min-width: 0;
+        font-size: 14px;
+        margin-top: 0;
+    }
+    
+    .input-group-text {
+        margin-top: 0;
     }
     
     .menu-bar {
@@ -1032,15 +1067,10 @@ html {
         align-items: center;
     }
     
-    /* Correction : sur mobile on laisse col-6 afficher 2 produits par ligne
-     * et on full-width uniquement les col-md-* (pas col-6) */
-    .col-md-3.col-6,
-    .col-md-4.col-6 {
-        /* Bootstrap gère nativement : 2 par ligne via col-6, OK */
-    }
-
-    /* 1 seul produit par ligne sur mobile pour garantir un design premium sans débordement */
+    /* 1 produit par ligne sur mobile pour garantir un design premium immobile et sans débordement */
     .product-item, 
+    .product-item.col-6,
+    .product-item.col-md-3,
     .similar-products [class*='col-'],
     #promo-container [class*='col-'],
     #new-arrivals-container [class*='col-'],
@@ -1048,7 +1078,12 @@ html {
         flex: 0 0 100% !important;
         max-width: 100% !important;
         width: 100% !important;
-        margin-bottom: 30px;
+        margin-bottom: 30px !important;
+        padding: 0 15px !important;
+    }
+    .row.g-4 {
+        --bs-gutter-x: 15px;
+        --bs-gutter-y: 15px;
     }
     
     /* Grille Bootstrap sur mobile - NE PAS forcer flex-direction:column
@@ -1319,20 +1354,55 @@ content: 'SEC';
 
 .product-card {
     background: #ffffff;
-    border-radius: 20px;
-    padding: 15px;
-    transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+    border-radius: 8px; /* Alibaba style: small radius */
+    padding: 8px; /* Alibaba style: tight padding */
+    transition: all 0.3s ease;
     border: 1px solid rgba(0,0,0,0.05);
-    box-shadow: 0 8px 20px rgba(0,0,0,0.05);
+    box-shadow: 0 2px 8px rgba(0,0,0,0.04);
     height: 100%;
     display: flex;
     flex-direction: column;
 }
 
 .product-card:hover {
-    transform: translateY(-10px);
-    box-shadow: 0 20px 40px rgba(255, 165, 0, 0.15);
-    border-color: rgba(255, 165, 0, 0.5);
+    transform: translateY(-3px);
+    box-shadow: 0 6px 15px rgba(0,0,0,0.1);
+    border-color: #ff5000;
+}
+
+.product-card h3 {
+    font-size: 13px !important;
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    text-align: left;
+    margin-top: 10px;
+    margin-bottom: 5px;
+    height: 36px;
+    line-height: 1.4;
+}
+
+.product-card h4, .product-card .price-badge {
+    font-size: 16px !important;
+    font-weight: 800;
+    color: #ff5000 !important;
+    text-align: left;
+    margin-top: auto;
+}
+
+.product-card .product-top img {
+    aspect-ratio: 1/1;
+    object-fit: cover;
+    width: 100%;
+    border-radius: 6px;
+}
+
+.product-card .stars {
+    text-align: left;
+    font-size: 10px;
+    margin-bottom: 5px;
 }
 
 /* Glassmorphism for containers */
@@ -1450,6 +1520,11 @@ content: 'SEC';
         text-align: center;
         display: block;
         width: 100%;
+    }
+    
+    /* Désactiver le sous-menu fixe noir au survol sur tablette et mobile */
+    .side-menu ul li:hover ul {
+        display: none !important;
     }
     
     /* Gérer l'ouverture du sous-menu sur mobile */
