@@ -5,14 +5,53 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="author" content="BONGO Bio Prince">
-    <meta name="description" content="E-COMMERCE">
-    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
-        rel="stylesheet">
+    <meta name="description" content="Primvo - Votre boutique en ligne de référence pour les vêtements, chaussures, accessoires mode et high-tech.">
+    <meta name="keywords" content="ecommerce, vêtements, chaussures, accessoires, montres, téléphones, achat en ligne">
+    
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://www.primvo.com/index.html">
+    <meta property="og:title" content="Primvo - Boutique E-Commerce Mode et High-Tech">
+    <meta property="og:description" content="Découvrez nos meilleures collections et promotions sur Primvo.">
+    <meta property="og:image" content="https://www.primvo.com/Images/orange-logo.png">
+
+    <!-- Twitter -->
+    <meta property="twitter:card" content="summary_large_image">
+    <meta property="twitter:url" content="https://www.primvo.com/index.html">
+    <meta property="twitter:title" content="Primvo - Boutique E-Commerce Mode et High-Tech">
+    <meta property="twitter:description" content="Découvrez nos meilleures collections et promotions sur Primvo.">
+    <meta property="twitter:image" content="https://www.primvo.com/Images/orange-logo.png">
+
+    <!-- Canonical URL -->
+    <link rel="canonical" href="https://www.primvo.com/index.html">
+
+    <!-- Preload Fonts & CSS -->
+    <link rel="preload" href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" as="style">
+    <link rel="preload" href="./css/style2.css" as="style">
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css">
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.6.0/css/all.min.css">
     <link rel="stylesheet" href="./css/style2.css">
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
-    <title>Site-Ecommerce</title>
+    
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" defer></script>
+    
+    <!-- Schema.org JSON-LD -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "WebSite",
+      "name": "Primvo",
+      "url": "https://www.primvo.com/",
+      "potentialAction": {
+        "@type": "SearchAction",
+        "target": "https://www.primvo.com/page/results.html?q={search_term_string}",
+        "query-input": "required name=search_term_string"
+      }
+    }
+    </script>
+    
+    <title>Primvo - Boutique E-Commerce Mode et High-Tech</title>
 </head>
 
 <body>
@@ -22,7 +61,7 @@
         <div class="Search-box">
             <i class="fa fa-bars" id="menu-btn" onclick="openmenu()"></i>
             <i class="fa fa-times" id="close-btn" onclick="closemenu()" style="display:none;"></i>
-            <img src="./Images/orange-logo.png" alt="LOGO">
+            <img src="./Images/orange-logo.png" alt="Logo Primvo E-commerce">
             <input type="text" class="form-control" placeholder="Rechercher...">
             <span class="input-group-text"><i class="fa fa-search"></i></span>
         </div>

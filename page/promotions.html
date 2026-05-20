@@ -3,14 +3,51 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Promotions et offres exclusives - Primvo">
+    <meta name="description" content="Découvrez nos promotions exceptionnelles et offres exclusives sur Primvo. Économisez sur vos vêtements, chaussures et accessoires préférés !">
+    <meta name="keywords" content="promotions, soldes, offres, réductions, ecommerce, Primvo">
+    
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://www.primvo.com/page/promotions.html">
+    <meta property="og:title" content="Primvo - Promotions & Offres Exclusives">
+    <meta property="og:description" content="Ne manquez pas nos meilleures affaires sur une large sélection de produits de mode et d'accessoires.">
+    <meta property="og:image" content="https://www.primvo.com/Images/orange-logo.png">
+
+    <!-- Twitter -->
+    <meta property="twitter:card" content="summary_large_image">
+    <meta property="twitter:url" content="https://www.primvo.com/page/promotions.html">
+    <meta property="twitter:title" content="Primvo - Promotions & Offres Exclusives">
+    <meta property="twitter:description" content="Ne manquez pas nos meilleures affaires sur une large sélection de produits de mode et d'accessoires.">
+    <meta property="twitter:image" content="https://www.primvo.com/Images/orange-logo.png">
+
+    <!-- Canonical URL -->
+    <link rel="canonical" href="https://www.primvo.com/page/promotions.html">
+
+    <!-- Preload -->
+    <link rel="preload" href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" as="style">
+    <link rel="preload" href="../css/style2.css" as="style">
+    <link rel="preload" href="../css/style3.css" as="style">
+
     <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css">
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.6.0/css/all.min.css">
     <link rel="stylesheet" href="../css/style2.css">
     <link rel="stylesheet" href="../css/style3.css">
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
-    <title>Primvo - Promotions</title>
+    
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" defer></script>
+    
+    <!-- Schema.org JSON-LD -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "ItemList",
+      "name": "Produits en Promotion",
+      "description": "Liste de nos articles en promotion",
+      "url": "https://www.primvo.com/page/promotions.html"
+    }
+    </script>
+    
+    <title>Primvo - Promotions & Offres Exclusives</title>
 </head>
 <body>
     <!-- BARRE DE NAVIGATION -->
@@ -18,7 +55,7 @@
         <div class="Search-box">
             <i class="fa fa-bars" id="menu-btn" onclick="openmenu()"></i>
             <i class="fa fa-times" id="close-btn" onclick="closemenu()" style="display:none;"></i>
-            <a href="../index.html"><img src="../Images/orange-logo.png" alt="LOGO"></a>
+            <a href="../index.html"><img src="../Images/orange-logo.png" alt="Logo Primvo E-commerce"></a>
             <div class="search-input-container">
                 <i class="fa fa-search search-icon-inside"></i>
                 <input type="text" class="form-control" placeholder="Rechercher un produit...">

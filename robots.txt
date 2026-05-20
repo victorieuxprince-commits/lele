@@ -1,0 +1,10 @@
+User-agent: *
+Allow: /
+
+# Bloquer l'accès au dossier de test et aux pages sensibles
+Disallow: /lele/
+Disallow: /admin.html
+Disallow: /page/admin.html
+Disallow: /cart.html
+
+Sitemap: https://www.primvo.com/sitemap.xml

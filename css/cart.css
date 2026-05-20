@@ -182,3 +182,95 @@
     box-shadow: 0 10px 20px rgba(255, 165, 0, 0.3);
 }
 
+/* ========== CART RESPONSIVE MOBILE (max-width: 768px) ========== */
+@media (max-width: 768px) {
+
+    .container.my-5 {
+        padding-left: 10px !important;
+        padding-right: 10px !important;
+        margin-top: 20px !important;
+        margin-bottom: 60px !important;
+    }
+
+    /* En-tête panier */
+    .d-flex.justify-content-between.align-items-center.mb-4 {
+        flex-wrap: wrap !important;
+        gap: 10px !important;
+    }
+
+    .d-flex.justify-content-between.align-items-center.mb-4 h1 {
+        font-size: 20px !important;
+    }
+
+    /* Rendre le tableau scrollable horizontalement */
+    .col-lg-8 .card.shadow-sm {
+        overflow-x: auto !important;
+        -webkit-overflow-scrolling: touch !important;
+    }
+
+    /* Supprimer overflow:hidden qui bloque le scroll horizontal */
+    .card.shadow-sm.border-0.rounded-4.overflow-hidden {
+        overflow: auto !important;
+    }
+
+    #cart-table {
+        min-width: 480px;
+    }
+
+    /* Stack vertical: liste articles + résumé */
+    .row.g-4 {
+        flex-direction: column !important;
+    }
+
+    .row.g-4 > .col-lg-8,
+    .row.g-4 > .col-lg-4 {
+        width: 100% !important;
+        max-width: 100% !important;
+        flex: 0 0 100% !important;
+    }
+
+    /* Résumé commande non sticky sur mobile */
+    .order-summary {
+        position: static !important;
+        top: auto !important;
+    }
+
+    /* Image produit panier */
+    .cart-product-info img {
+        width: 60px !important;
+        height: 60px !important;
+    }
+
+    .cart-product-info {
+        gap: 10px !important;
+    }
+
+    /* Bouton paiement */
+    #checkout-btn {
+        padding: 14px !important;
+        font-size: 14px !important;
+    }
+
+    /* Bouton quantité */
+    .qty-input {
+        width: 50px !important;
+        height: 32px !important;
+    }
+}
+
+@media (max-width: 480px) {
+    #cart-table {
+        min-width: 420px;
+    }
+
+    .cart-product-info img {
+        width: 50px !important;
+        height: 50px !important;
+    }
+
+    .cart-table th,
+    .cart-table td {
+        padding: 10px 8px !important;
+        font-size: 12px !important;
+    }
+}
